@@ -1,0 +1,21 @@
+name: SpatialAR
+options:
+  bundleIdPrefix: com.spatialar
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  SpatialAR:
+    type: application
+    platform: iOS
+    sources:
+      - SpatialAR
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.spatialar.app
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: SpatialAR/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        ENABLE_BITCODE: NO
